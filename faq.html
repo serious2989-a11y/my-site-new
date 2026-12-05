@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Частые вопросы (FAQ) — ИП Васильев Д.С.</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo">ЦФА Сопровождение</a>
+    <button class="menu-toggle" aria-label="Меню" onclick="document.querySelector('.nav-links').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="/index.html#about">О нас</a></li>
+        <li><a href="/index.html#services">Услуги</a></li>
+        <li><a href="/steps.html">Как работаем</a></li>
+        <li><a href="/why.html">Преимущества</a></li>
+        <li><a href="/contacts.html">Контакты</a></li>
+        <li><a href="/faq.html">FAQ</a></li>
+        <li><a href="/oferta.html">Оферта</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="text-page">
+  <div class="text-inner">
+    <a class="back-top" href="/">← Вернуться на главную</a>
+
+    <h1 class="fade-in">Часто задаваемые вопросы</h1>
+    <p class="pub-date fade-in">Ответы на самые частые вопросы наших клиентов.</p>
+    <hr/>
+
+    <!-- Category: О сути работы -->
+    <div class="faq-category">
+      <h2 class="fade-in">🔹 О сути работы и услуги</h2>
+
+      <div class="faq-item fade-in">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Что такое цифровые финансовые активы (ЦФА)?</button>
+        <div class="faq-answer"><p>Цифровые финансовые активы — это цифровые права, которые признаются имуществом согласно Федеральному закону № 259-ФЗ от 31.07.2020. Они могут использоваться как средство обмена в рамках децентрализованных информационных систем.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .1s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Чем именно вы помогаете?</button>
+        <div class="faq-answer"><p>Мы не управляем вашими средствами и не обещаем доходность. Наша задача — технически и документально сопровождать вашу операцию с ЦФА: подбираем контрагентов, контролируем каждый этап сделки, оформляем документы.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .2s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Вы принимаете деньги в управление?</button>
+        <div class="faq-answer"><p>Нет. Мы не привлекаем средства клиентов и не гарантируем доходность. Мы оказываем услугу информационно-технического сопровождения операции. Все расчёты проходят официально, через расчётный счёт ИП.</p></div>
+      </div>
+    </div>
+
+    <!-- Category: Оплата и документы -->
+    <div class="faq-category">
+      <h2 class="fade-in">💰 Оплата и документы</h2>
+
+      <div class="faq-item fade-in">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Как оплатить услугу?</button>
+        <div class="faq-answer"><p>После согласования условий мы выдаём вам платёжную ссылку или счёт на оплату. Оплата производится любым удобным способом: через систему быстрых платежей (СБП), банковским переводом.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .1s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Я получу чек после оплаты?</button>
+        <div class="faq-answer"><p>Да, после каждой оплаты вы получаете кассовый чек по 54-ФЗ автоматически. Чек приходит на указанный при оплате email или номер телефона.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .2s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Какие документы я получу?</button>
+        <div class="faq-answer"><p>По каждой операции вы получаете: кассовый чек по 54-ФЗ; документы, подтверждающие оказание услуг; условия публичной оферты, которую вы принимаете перед началом работы.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .3s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Какую систему налогообложения применяете?</button>
+        <div class="faq-answer"><p>ИП применяет упрощённую систему налогообложения (УСН). НДС не облагается в соответствии со статьёй 346.11 НК РФ.</p></div>
+      </div>
+    </div>
+
+    <!-- Category: Безопасность -->
+    <div class="faq-category">
+      <h2 class="fade-in">🛡️ Безопасность и юридические вопросы</h2>
+
+      <div class="faq-item fade-in">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Насколько безопасно работать с вами?</button>
+        <div class="faq-answer"><p>Мы работаем полностью официально: ИП зарегистрировано, есть ОГРНИП и ИНН; работаем по публичной оферте; все платежи — только на расчётный счёт ИП; перед операцией проверяем контрагентов; соблюдаем требования 115-ФЗ.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .1s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Мошенники ли вы? Как проверить вашу надёжность?</button>
+        <div class="faq-answer"><p>Это справедливый вопрос в сфере ЦФА. Доказательства нашей легальности:<br/>• Регистрация как ИП (ОГРНИП 326570000032900, ИНН 570305313172)<br/>• Публичная оферта на сайте — юридически обязывающий документ<br/>• Чеки по 54-ФЗ на каждую операцию<br/>• Работа через официальный расчётный счёт Т-Банка<br/>• Прозрачные условия без скрытых платежей<br/><br/>Вы можете связаться с нами любым способом и убедиться в официальном подходе.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .2s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Что если у нас возникнет спор?</button>
+        <div class="faq-answer"><p>Споры решаются сначала переговорами. Если договориться не удаётся — в суде по месту нахождения ИП (Орловская область, г. Мценск). Досудебный порядок обязателен, ответ на претензию — в течение 30 дней.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .3s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Могу ли я отказаться от услуги?</button>
+        <div class="faq-answer"><p>Да, вы можете отказаться от Услуг до момента их оказания с возвратом уплаченных денежных средств (за вычетом фактически понесённых Исполнителем расходов). Подробности — в пункте 5.4 публичной оферты.</p></div>
+      </div>
+    </div>
+
+    <!-- Category: Процесс работы -->
+    <div class="faq-category">
+      <h2 class="fade-in">⚙️ Процесс работы</h2>
+
+      <div class="faq-item fade-in">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Сколько времени занимает одна операция?</button>
+        <div class="faq-answer"><p>Заявка рассматривается в течение рабочего дня. Большинство операций закрываем в день обращения. Конкретные сроки согласовываются индивидуально при подаче заявки.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .1s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Что нужно, чтобы начать работу?</button>
+        <div class="faq-answer"><p>1. Напишите нам в Telegram: @dmitriy_vasilev_biz<br/>2. Опишите задачу: сумма, сроки, условия<br/>3. Получите подтверждение возможности и фиксированную стоимость<br/>4. Принимаете оферту и оплачиваете<br/>5. Получаете чек и начинаем работу</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .2s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">В какое время вы доступны?</button>
+        <div class="faq-answer"><p>Понедельник–Пятница: 9:00–21:00 по МСК. Суббота: 10:00–16:00 по МСК. Воскресенье — выходной. Пишите в любое время — ответим при первой возможности.</p></div>
+      </div>
+
+      <div class="faq-item fade-in" style="transition-delay: .3s">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('active')">Можно ли работать удалённо?</button>
+        <div class="faq-answer"><p>Да, вся работа ведётся дистанционно. Мы общаемся через Telegram, почту и предоставляем все документы в электронном виде.</p></div>
+      </div>
+    </div>
+
+    <!-- Contact reminder -->
+    <hr/>
+    <h2 class="fade-in">Не нашли ответ на свой вопрос?</h2>
+    <p class="fade-in">Свяжитесь с нами любым удобным способом:</p>
+    <div style="display:flex; flex-wrap:wrap; gap:10px;" class="fade-in">
+      <a class="btn-primary" href="https://t.me/dmitriy_vasilev_biz" target="_blank" rel="noopener" style="margin-top:0;">✈️ Telegram</a>
+      <a class="btn-primary" href="https://wa.me/79103072020" target="_blank" rel="noopener" style="margin-top:0; background:#25d366;">💬 WhatsApp</a>
+      <a class="btn-primary" href="mailto:i@dmitrijvasilev.ru" style="margin-top:0;">📧 Email</a>
+    </div>
+    <br/><a class="back-top" href="/">← Вернуться на главную</a>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">ИП Васильев Дмитрий Сергеевич</div>
+        <p class="footer-tagline">Информационно-техническое сопровождение операций с цифровыми финансовыми активами (ЦФА).</p>
+        <div class="footer-regs">
+          <span>ОГРНИП: 326570000032900</span>
+          <span>ИНН: 570305313172</span>
+          <span>УСН, чеки по 54-ФЗ</span>
+        </div>
+      </div>
+      <div class="footer-nav">
+        <div class="footer-nav-title">Документы</div>
+        <ul>
+          <li><a href="/oferta.html">Публичная оферта</a></li>
+          <li><a href="/privacy.html">Политика обработки персональных данных</a></li>
+          <li><a href="/faq.html">Частые вопросы (FAQ)</a></li>
+          <li><a href="/contacts.html">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ИП Васильев Дмитрий Сергеевич | ОГРНИП: 326570000032900 | ИНН: 570305313172</span>
+      <span>Орловская обл., г. Мценск</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/scroll-animations.js"></script>
+</body>
+</html>
